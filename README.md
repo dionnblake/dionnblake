@@ -10,7 +10,15 @@ In independent projects, I design workflows, direct AI-assisted implementation, 
 
 Play a preview for a short visual walkthrough; open its project for details and demonstration scope.
 
-### 1. [AI Post-Sales Support Autopilot](https://github.com/dionnblake/ai-post-sales-support-autopilot)
+### 1. [Council of Agents V2](https://github.com/dionnblake/council-of-agents-v2-case-study)
+
+[![Council of Agents V2: visual walkthrough](https://raw.githubusercontent.com/dionnblake/council-of-agents-v2-case-study/main/assets/demo.gif)](https://github.com/dionnblake/council-of-agents-v2-case-study)
+
+*Historical preview: October 12, 2026 | Synthetic read-only fixtures | No live core connection*
+
+Structured deliberation with a human decision boundary. The actual V2 core is distinct from V1 and from its synthetic read-only interface preview. Fixture screens do not prove a live multi-provider debate. **Private V2 implementation; public case study.**
+
+### 2. [AI Post-Sales Support Autopilot](https://github.com/dionnblake/ai-post-sales-support-autopilot)
 
 [![AI Post-Sales Support Autopilot: visual walkthrough](https://raw.githubusercontent.com/dionnblake/ai-post-sales-support-autopilot/main/docs/demo.gif)](https://github.com/dionnblake/ai-post-sales-support-autopilot)
 
@@ -18,15 +26,15 @@ Play a preview for a short visual walkthrough; open its project for details and 
 
 LLM-assisted support pipeline: ticket triage (category, urgency, sentiment), RAG-grounded reply drafts with checked source citations, queue routing, SLA escalation, and human approval bound to the exact draft before anything is sent. 65 tests, CI, and a [live demo](https://support-autopilot-demo.streamlit.app). **Public source and live demo.**
 
-### 2. [Library of Knowledge](https://github.com/dionnblake/library-of-knowledge-case-study)
+### 3. [Library of Knowledge](https://github.com/dionnblake/library-of-knowledge-case-study)
 
-[![Library of Knowledge: visual walkthrough](https://raw.githubusercontent.com/dionnblake/library-of-knowledge-case-study/main/assets/demo.gif)](https://github.com/dionnblake/library-of-knowledge-case-study)
+[![Library of Knowledge: Search and Citations screen](https://raw.githubusercontent.com/dionnblake/library-of-knowledge-case-study/main/assets/search-citations.png)](https://github.com/dionnblake/library-of-knowledge-case-study)
 
-*Original synthetic documents | Recorded retrieval reports | Not an app UI recording*
+*Actual Search and Citations app screen | 7,535 books | Page-level citation provenance*
 
 Private document search and evidence retrieval. An isolated original-document demonstration shows source passages, search-only fallback when synthesis is unavailable, and abstention when evidence is missing. **Private implementation; public case study.**
 
-### 3. [Company OS Case Study](https://github.com/dionnblake/company-os-case-study)
+### 4. [Company OS Case Study](https://github.com/dionnblake/company-os-case-study)
 
 [![Company OS: visual walkthrough](https://raw.githubusercontent.com/dionnblake/company-os-case-study/main/assets/interface-demo.gif)](https://github.com/dionnblake/company-os-case-study)
 
@@ -34,7 +42,7 @@ Private document search and evidence retrieval. An isolated original-document de
 
 Human-controlled AI workflow orchestration with THE COMPANY / Owner Console V1 interface. The visual shell shows work, owner review, governance and systems using development fixtures. Component contracts and integrated readiness are presented separately. **Private implementations; architecture case study.**
 
-### 4. [LTX Content Director Max](https://github.com/dionnblake/ltx-content-director-max-case-study)
+### 5. [LTX Content Director Max](https://github.com/dionnblake/ltx-content-director-max-case-study)
 
 [![LTX Content Director Max: visual walkthrough](https://raw.githubusercontent.com/dionnblake/ltx-content-director-max-case-study/main/assets/interface-demo.gif)](https://github.com/dionnblake/ltx-content-director-max-case-study)
 
@@ -42,21 +50,13 @@ Human-controlled AI workflow orchestration with THE COMPANY / Owner Console V1 i
 
 AI-video intake, preparation, validation and review. The frontend walkthrough shows six brief-collection steps with fictional data. Separate queue evidence demonstrates deterministic job IDs and simulated retries; no media is generated. **Private implementation; public case study.**
 
-### 5. [Python Mission Control](https://github.com/dionnblake/python-mission-control)
+### 6. [Python Mission Control](https://github.com/dionnblake/python-mission-control)
 
 [![Python Mission Control: visual walkthrough](https://raw.githubusercontent.com/dionnblake/python-mission-control/master/assets/demo.gif)](https://github.com/dionnblake/python-mission-control)
 
 *Historical native screenshots: September 11, 2026 | Isolated test profile | Slideshow*
 
 An offline Python-learning desktop application with real CPython execution tracing and local progress storage. Fresh component evidence and historical native verification are labeled separately. **Public application source.**
-
-### 6. [Council of Agents V2](https://github.com/dionnblake/council-of-agents-v2-case-study)
-
-[![Council of Agents V2: visual walkthrough](https://raw.githubusercontent.com/dionnblake/council-of-agents-v2-case-study/main/assets/demo.gif)](https://github.com/dionnblake/council-of-agents-v2-case-study)
-
-*Historical preview: October 12, 2026 | Synthetic read-only fixtures | No live core connection*
-
-Structured deliberation with a human decision boundary. The actual V2 core is distinct from V1 and from its synthetic read-only interface preview. Fixture screens do not prove a live multi-provider debate. **Private V2 implementation; public case study.**
 
 ## Demonstrated project technologies
 
