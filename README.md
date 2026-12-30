@@ -28,9 +28,9 @@ LLM-assisted support pipeline: ticket triage (category, urgency, sentiment), RAG
 
 ### 3. [Library of Knowledge](https://github.com/dionnblake/library-of-knowledge-case-study)
 
-[![Library of Knowledge: Search and Citations screen](https://raw.githubusercontent.com/dionnblake/library-of-knowledge-case-study/main/assets/search-citations.png)](https://github.com/dionnblake/library-of-knowledge-case-study)
+[![Library of Knowledge: visual walkthrough](https://raw.githubusercontent.com/dionnblake/library-of-knowledge-case-study/main/assets/demo.gif)](https://github.com/dionnblake/library-of-knowledge-case-study)
 
-*Actual Search and Citations app screen | Page-level citation provenance*
+*Original synthetic documents | Recorded retrieval reports | Not an app UI recording*
 
 Private document search and evidence retrieval. An isolated original-document demonstration shows source passages, search-only fallback when synthesis is unavailable, and abstention when evidence is missing. **Private implementation; public case study.**
 
